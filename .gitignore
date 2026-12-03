@@ -1,0 +1,7 @@
+.DS_Store
+__MACOSX/
+node_modules/
+dist/
+.vercel/
+.env*
+PacePune/server/data/*.json

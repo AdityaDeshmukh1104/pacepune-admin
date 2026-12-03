@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm --prefix PacePune ci",
+  "buildCommand": "node scripts/build-demo.mjs",
+  "outputDirectory": "PacePune/dist",
+  "rewrites": [
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/api/gtfs/pmpml/:path*", "destination": "https://maps.reclaim.city/pmpml/:path*" }
+  ]
+}
